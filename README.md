@@ -13,6 +13,9 @@ Create a unified system where:
 - **Philosophy** (spiritual-g-code) provides timing and meaning
 - **Psychology** (psychological-g-code) offers introspection
 - **Physicality** (physiological-g-code) grounds everything in embodied practice
+- **Worlds** (sanctuary-g-code) builds deterministic habitats for embodied minds
+- **Evidence** (specimen-g-code) turns raw data into testimony-grade specimens
+- **Awareness** (panopticon-g-code) watches the ecosystem and the self
 
 ---
 
